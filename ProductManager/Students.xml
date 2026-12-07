@@ -1,0 +1,37 @@
+
+<?xml version="1.0" encoding="UTF-8"?>
+<students>
+
+    <student>
+        <id>1</id>
+        <name>Ahmed</name>
+        <mark1>15</mark1>
+        <mark2>14</mark2>
+        <mark3>16</mark3>
+    </student>
+
+    <student>
+        <id>2</id>
+        <name>Sarah</name>
+        <mark1>18</mark1>
+        <mark2>17</mark2>
+        <mark3>19</mark3>
+    </student>
+
+    <student>
+        <id>3</id>
+        <name>Yacine</name>
+        <mark1>8</mark1>
+        <mark2>10</mark2>
+        <mark3>9</mark3>
+    </student>
+
+    <student>
+        <id>4</id>
+        <name>Amira</name>
+        <mark1>12</mark1>
+        <mark2>13</mark2>
+        <mark3>11</mark3>
+    </student>
+
+</students>
